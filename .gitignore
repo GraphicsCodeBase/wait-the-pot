@@ -1,0 +1,32 @@
+# Unreal generated folders
+Binaries/
+Build/*
+!Build/Windows/
+Build/Windows/*
+!Build/Windows/*.ico
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Plugin build output
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Packaged builds
+Packaged/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# OS
+Thumbs.db
+desktop.ini
